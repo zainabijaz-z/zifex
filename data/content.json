@@ -1,0 +1,124 @@
+{
+  "services": [
+    {
+      "id": "networking-firewall",
+      "title": "Networking & Firewall",
+      "summary": "Secure network design, firewall setup, segmentation and VPN remote access.",
+      "body": "",
+      "icon": "i-net",
+      "page": "services/networking-firewall.html",
+      "points": [
+        "Firewall setup and rule review",
+        "Network segmentation",
+        "Secure remote access with VPN"
+      ]
+    },
+    {
+      "id": "cloud-security",
+      "title": "Cloud Security",
+      "summary": "Cloud systems set up so the safe way is also the easy way.",
+      "body": "",
+      "icon": "i-cloud",
+      "page": "services/cloud-security.html",
+      "points": [
+        "Azure account and access setup",
+        "Network and storage rules",
+        "Backup and recovery basics"
+      ]
+    },
+    {
+      "id": "web-application-testing",
+      "title": "Web Application Testing",
+      "summary": "Penetration testing and scanning to find weaknesses in web apps and APIs.",
+      "body": "",
+      "icon": "i-web",
+      "page": "services/web-application-testing.html",
+      "points": [
+        "Manual and automated testing",
+        "Checks against common web risks (OWASP Top 10)",
+        "Findings ranked by risk"
+      ]
+    },
+    {
+      "id": "security-monitoring",
+      "title": "Security Monitoring",
+      "summary": "See suspicious activity while it is still small.",
+      "body": "",
+      "icon": "i-eye",
+      "page": "services/security-monitoring.html",
+      "points": [
+        "Wazuh setup and tuning",
+        "Log collection and alerts",
+        "Plain-language alert reports"
+      ]
+    },
+    {
+      "id": "vulnerability-assessment",
+      "title": "Vulnerability Assessment",
+      "summary": "Find the weak spots before someone else does.",
+      "body": "",
+      "icon": "i-shield",
+      "page": "services/vulnerability-assessment.html",
+      "points": [
+        "Scans of servers and devices",
+        "Findings ranked by risk",
+        "A short, ordered fix list"
+      ]
+    },
+    {
+      "id": "it-support",
+      "title": "IT Support",
+      "summary": "Reliable administration and managed IT support for smooth daily operations.",
+      "body": "",
+      "icon": "i-desk",
+      "page": "services/it-support.html",
+      "points": [
+        "Device and user setup",
+        "Updates and patching",
+        "Backups and basic maintenance"
+      ]
+    },
+    {
+      "id": "surveillance-solutions",
+      "title": "Surveillance Solutions",
+      "summary": "CCTV and access control to protect your premises and assets.",
+      "body": "",
+      "icon": "i-cam",
+      "page": "services/surveillance-solutions.html",
+      "points": [
+        "Camera planning and setup",
+        "Access control",
+        "Remote viewing setup"
+      ]
+    },
+    {
+      "id": "cybersecurity-training",
+      "title": "Cybersecurity Training",
+      "summary": "Hands-on awareness training that builds security habits across your team.",
+      "body": "",
+      "icon": "i-cap",
+      "page": "services/cybersecurity-training.html",
+      "points": [
+        "Staff awareness sessions",
+        "Phishing awareness",
+        "Password and account safety"
+      ]
+    },
+    {
+      "id": "saas-development",
+      "title": "SaaS Development",
+      "summary": "Scalable, secure software-as-a-service built with security from day one.",
+      "body": "",
+      "icon": "i-code",
+      "page": "services/saas-development.html",
+      "points": [
+        "Secure-by-design builds",
+        "Cloud-ready architecture",
+        "Authentication and access control"
+      ]
+    }
+  ],
+  "courses": [],
+  "products": [],
+  "blog": []
+}

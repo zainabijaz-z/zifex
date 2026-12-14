@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Admin | ZIFEX</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=3">
+</head>
+<body>
+<div class="adm">
+<div id="status" role="status"></div>
+
+<form id="login" class="login panel">
+<h1>ZIFEX Admin</h1>
+<label>Password<input name="password" type="password" required autocomplete="current-password"></label>
+<label>6-digit code (authenticator app)<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="8"></label>
+<button class="btn primary">Sign in</button>
+<p class="fine">Your session ends automatically after 8 hours.</p>
+</form>
+
+<div id="dash" hidden>
+<div class="abar"><div id="tabs" role="tablist"></div><div><a class="btn sm" href="../index.html" target="_blank" rel="noopener">View site</a><button class="btn sm danger" id="out" type="button">Sign out</button></div></div>
+<h1 id="heading"></h1>
+<div class="scroll"><table><tbody id="rows"></tbody></table></div>
+<h3 class="fh" id="formtitle"></h3>
+<form id="edit" class="panel">
+<label>Title<input name="title" required maxlength="120"></label>
+<label>Short description (shown on the card)<input name="summary" required maxlength="220"></label>
+<label>Full details (blank line = new paragraph, "- " at line start = bullet)<textarea name="body" maxlength="20000"></textarea></label>
+<div class="row2"><label data-for="courses products services">Price (optional)<input name="price" maxlength="40" placeholder="e.g. Rs 5,000"></label>
+<label data-for="blog">Date<input name="date" type="date"></label>
+<label data-for="services">Icon<select name="icon"></select></label></div>
+<label data-for="courses products services">Button link (optional, empty = WhatsApp)<input name="link" maxlength="500" placeholder="https://..."></label>
+<label>Picture (optional)<input name="file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+<label data-if="image" style="display:flex;gap:8px"><input type="checkbox" name="noimage"> Remove current picture</label>
+<label style="display:flex;gap:8px"><input type="checkbox" name="hidden"> Hide from website</label>
+<div class="actions" style="margin-top:8px"><button class="btn primary">Save and publish</button><button class="btn" type="button" id="cancel">Clear</button></div>
+<p class="fine">Changes appear on the live site after it rebuilds, usually in a minute or two. If the repository is public, hidden items can still be read there.</p>
+</form>
+</div>
+</div>
+<script src="../assets/js/admin.js"></script>
+</body>
+</html>
