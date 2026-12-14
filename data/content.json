@@ -79,19 +79,6 @@
       ]
     },
     {
-      "id": "surveillance-solutions",
-      "title": "Surveillance Solutions",
-      "summary": "CCTV and access control to protect your premises and assets.",
-      "body": "",
-      "icon": "i-cam",
-      "page": "services/surveillance-solutions.html",
-      "points": [
-        "Camera planning and setup",
-        "Access control",
-        "Remote viewing setup"
-      ]
-    },
-    {
       "id": "cybersecurity-training",
       "title": "Cybersecurity Training",
       "summary": "Hands-on awareness training that builds security habits across your team.",
