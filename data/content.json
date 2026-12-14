@@ -90,19 +90,6 @@
         "Phishing awareness",
         "Password and account safety"
       ]
-    },
-    {
-      "id": "saas-development",
-      "title": "SaaS Development",
-      "summary": "Scalable, secure software-as-a-service built with security from day one.",
-      "body": "",
-      "icon": "i-code",
-      "page": "services/saas-development.html",
-      "points": [
-        "Secure-by-design builds",
-        "Cloud-ready architecture",
-        "Authentication and access control"
-      ]
     }
   ],
   "courses": [],
